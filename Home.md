@@ -74,7 +74,7 @@ Check out [🛠️ Implementation Notes](./🛠%EF%B8%8F-Implementation-Notes) f
 
 Crawling the web isn’t easy — check out [🐞 Progress and Improvements](./🐞-Crawler-URL-Fetching-Issues-–-Progress-and-Improvements) and [🛠️ The Challenges](./🛠️-Crawler-URL-Fetching-Issues-‐-The-Challenges) to see what was done and achieved.
 
-A discussion on thread number optimization can be found on [🚀 Performance Tuning: Thread Count](./🚀 Performance Tuning: Thread Count).
+A discussion on thread number optimization can be found on [🚀 Performance Tuning: Thread Count](./🚀-Performance-Tuning:-Thread-Count).
 
 ---
 
