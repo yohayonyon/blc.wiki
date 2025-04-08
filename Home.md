@@ -1,4 +1,4 @@
-# 🧭 Welcome to the Broken Links Crawler (BLC) – Capstone Project Wiki
+# 🧭 Welcome to the wiki of Broken Links Crawler (BLC)
 
 ---
 
@@ -66,9 +66,11 @@ BLC serves as a platform to reinforce core software engineering principles while
 
 ## 📁 Get Started
 
-> Visit the [🚀 Command-Line Usage](./🚀-Command‐Line-Usage) page to learn how to configure, run, and customize BLC.
+Visit the [🚀 Command-Line Usage](./🚀-Command‐Line-Usage) page to learn how to configure, run, and customize BLC.
 
-Explore the architecture and implementation in the [📐 High-Level Design](./📐-High‐Level‐Design) section.
+Explore the sections - [📊 Initial Software Requirements](Software-Requirements), [📐 High-Level Design](./High‐Level‐Design) to explore the project's origin and architecture.
+
+Check out 🛠️ Implementation Notes for how it was built, including key tools and technologies used.
 
 ---
 
