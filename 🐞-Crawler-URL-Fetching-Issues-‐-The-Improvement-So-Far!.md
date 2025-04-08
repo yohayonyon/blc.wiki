@@ -2,7 +2,7 @@ Sometimes URLs were not fetched successfully by the crawler, even though they wo
 
 ---
 
-# 🔤 URLs with Special Characters
+## 🔤 URLs with Special Characters
 
 Certain URLs containing special characters—such as **Hebrew letters**—could not be opened by the crawler.
 
@@ -11,9 +11,9 @@ Use **IDNA (Internationalized Domain Names in Applications)** encoding to proper
 
 ---
 
-# 🔐 SSL Verification Errors
+## 🔐 SSL Verification Errors
 
-## ❌ Case 1: SSL: CERTIFICATE_VERIFY_FAILED – Missing Root or Intermediate Certificates
+### ❌ Case 1: SSL: CERTIFICATE_VERIFY_FAILED – Missing Root or Intermediate Certificates
 
 Some websites failed certificate validation because Python's default certificate store may be outdated or missing necessary certificates (e.g., intermediate certs).
 
@@ -22,7 +22,7 @@ Use the [`certifi`](https://pypi.org/project/certifi/) package, which includes a
 
 ---
 
-## 🌀 Case 2: SSL: CERTIFICATE_VERIFY_FAILED – Incomplete Certificate Chain
+### 🌀 Case 2: SSL: CERTIFICATE_VERIFY_FAILED – Incomplete Certificate Chain
 
 A complete certificate chain includes:
 
