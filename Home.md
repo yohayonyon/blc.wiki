@@ -1,19 +1,60 @@
-Welcome to the Broken Links Crawler (BLC) wiki!
+# 🧭 Welcome to the Broken Links Crawler (BLC) Wiki
 
-# 🔍 Overview
+---
 
-**BLC (Broken Links Crawler)** is a command-line tool developed in Python, designed to scan a website and identify broken or problematic hyperlinks. It is especially useful for web administrators, developers, and content managers who need to ensure the reliability and integrity of their online content.
+## 🔍 Overview
 
-The tool is optimized for performance and scalability, supporting multi-threaded execution and customizable parameters to adapt to various scanning scenarios. Whether you're maintaining a personal site or managing large-scale institutional pages, BLC helps detect issues such as 404 errors, dead domains, HTTP/HTTPS mismatches, and misleading HTTP responses.
+**BLC (Broken Links Crawler)** is a Python-based command-line utility designed to scan websites and detect broken or problematic hyperlinks. It's especially valuable for:
+
+- Web administrators
+- Developers
+- Content managers
+- QA and DevOps engineers
+
+Whether you're maintaining a personal blog or managing large-scale institutional websites, BLC helps ensure the integrity and reliability of your site's external and internal links.
+
+---
+
+## ⚡ What BLC Can Do
+
+BLC is optimized for performance, flexibility, and ease of use. It supports multi-threaded crawling and extensive configuration options to suit a wide range of scanning needs.
+
+---
 
 ## ✅ Key Features
 
-- Fast, multi-threaded website crawling
-- Detection of various link issues (e.g., 404 Not Found, DNS errors, HTTP to HTTPS mismatches)
-- External link validation without deep crawling
-- Optional parsing of PDF documents for embedded links
-- Configurable crawl depth, thread count, and output format (e.g., JSON)
-- Email-based reporting with flexible trigger conditions
-- Compatible with both Linux Ubuntu and Windows, implemented in Python
+- 🚀 **High-performance, multi-threaded crawling**
+- 🛑 **Detection of broken links**, including:
+  - `404 Not Found`
+  - DNS resolution failures
+  - HTTP to HTTPS mismatches
+  - Misleading `200 OK` error pages
+- 🌐 **Validation of external links** without deep recursion
+- 📄 **Optional PDF parsing** to extract and validate links inside documents
+- 🎛️ **Configurable options** for:
+  - Crawl depth
+  - Thread count
+  - Output format (`JSON`, `HTML`, `Text`)
+- 📬 **Email-based reporting** with configurable triggers:
+  - Always send
+  - Send on error
+  - Never send
+- 🖥️ **Cross-platform compatible**:
+  - Runs on Linux (Ubuntu) and Windows
+  - Can be packaged into standalone executables (`blc`, `blc.exe`)
+- 🔓 **Open-source** and easy to integrate into:
+  - CI/CD pipelines
+  - Scheduled cron jobs
+  - Manual audits and automated health checks
 
-BLC is fully open-source and easy to integrate into CI/CD workflows, automated audits, or one-off checks to ensure your links are always working as expected.
+---
+
+## 📁 Get Started
+
+> Head over to the [Usage Guide](./Command-Line-Usage) for setup instructions, examples, and CLI options.
+
+Looking to contribute? Have feedback? Want to report an issue? Visit the [GitHub repository](https://github.com/your-org/blc).
+
+---
+
+Ensure your site stays healthy and link-error free — with BLC.
