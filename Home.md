@@ -30,7 +30,7 @@ BLC is optimized for performance, flexibility, and ease of use. It supports mult
   - HTTP to HTTPS mismatches
   - Misleading `200 OK` error pages
 - 🌐 **Validation of external links** without deep recursion
-- 📄 **Optional PDF parsing** to extract and validate links inside documents
+- 📄 **Optional PDF parsing** to extract and validate links inside documents - under implementation.
 - 🎛️ **Configurable options** for:
   - Crawl depth
   - Thread count
