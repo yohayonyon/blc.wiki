@@ -70,7 +70,11 @@ Visit the [🚀 Command-Line Usage](./🚀-Command‐Line-Usage) page to learn h
 
 Explore the sections - [📊 Initial Software Requirements](./Software-Requirements), [📐 High-Level Design](./High‐Level-Design) to explore the project's origin and architecture.
 
-Check out [🛠️ Implementation Notes](./🛠%EF%B8%8F-Implementation-Notes) for how it was built, including key tools and technologies used.
+Check out [🛠️ Implementation Notes](./🛠%EF%B8%8F-Implementation-Notes) for insights into the tools, technologies, and key implementation decisions.
+
+Crawling the web isn’t easy — check out [🐞 Progress and Improvements](./🐞-Crawler-URL-Fetching-Issues-–-Progress-and-Improvements) and [🛠️ The Challenges](./🛠️-Crawler-URL-Fetching-Issues-‐-The-Challenges) to see what was done and achieved.
+
+A thread number optimization discussion can be found here.
 
 ---
 
