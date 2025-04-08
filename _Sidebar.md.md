@@ -21,3 +21,7 @@
 
 - [🚀 Performance Tuning: Thread Count](./🚀-Performance-Tuning:-Thread-Count)  
   Discussion on thread number optimization.
+
+
+- [📄Sample Outputs](./📄Sample-Outputs)
+  See it in action!
