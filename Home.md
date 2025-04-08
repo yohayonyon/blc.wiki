@@ -18,7 +18,7 @@
 
 1. The system shall detect the following types of errors:
     1. **404 Not Found** – Link points to a non-existent file.
-    2. **HTTP to HTTPS Mismatch** – A link redirects from HTTP to HTTPS without proper source configuration.
+    2. **HTTP to HTTPS Mismatch** – A link redirects from HTTP to HTTPS.
     3. **False 200 OK** – A website returns HTTP 200 status, but the content is actually an error page (e.g., WordPress custom 404).
     4. **403 DNS Error** – Domain name does not exist (DNS resolution failure).
 2. A link is considered **external** if it does not begin with any of the scanned base URLs.
