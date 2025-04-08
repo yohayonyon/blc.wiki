@@ -1,4 +1,4 @@
-# 🧭 Welcome to the wiki of Broken Links Crawler (BLC)
+# 🕷️ Welcome to the wiki of Broken Links Crawler (BLC)
 
 ---
 
