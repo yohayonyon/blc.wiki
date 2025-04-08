@@ -37,22 +37,22 @@ To manage the interaction between threads safely and effectively:
 
 This is the primary class of the application. It coordinates and manages the following components:
 
-- `WorkerManager`
-- `Crawler`
-- `Report`
-- `EmailReportSender`
+- [`WorkerManager`](#workermanager)
+- [`Crawler`](#crawler)
+- [`Report`](#report)
+- [`EmailReportSender`](#emailreportsender)
 
-The `WorkerManager` utilizes the `Crawler` for link processing. After crawling is complete, `Report` instances are responsible for generating output, and `EmailReportSender` handles optional email delivery of the report.
+The [`WorkerManager`](#workermanager) utilizes the [`Crawler`](#crawler) for link processing. After crawling is complete, [`Report`](#report) instances are responsible for generating output, and [`EmailReportSender`](#emailreportsender) handles optional email delivery of the report.
 
 ---
 
 ### `WorkerManager`
 
-This class orchestrates task execution in parallel threads. It is initialized with a task and a `Processor` instance responsible for processing that task. Its responsibilities include:
+This class orchestrates task execution in parallel threads. It is initialized with a task and a [`Processor`](#processor) instance responsible for processing that task. Its responsibilities include:
 
 - Creating a **task queue** and adding the initial task.
 - Launching the specified number of worker threads.
-- Each worker thread fetches tasks from the queue and delegates them to `Processor.process()` for handling.
+- Each worker thread fetches tasks from the queue and delegates them to [`Processor.process()`](#processor) for handling.
 - If `process()` identifies additional tasks during execution, they are added to the queue.
 - The manager ensures **task uniqueness** by tracking previously seen tasks and avoiding duplicates.
 
@@ -68,7 +68,7 @@ An **abstract class** defining the interface for task processing. It includes a 
 
 ### `Crawler`
 
-A concrete implementation of the `Processor` class. It is instantiated by `BrokenLinksCrawler` and passed to the `WorkerManager` for use in concurrent task execution.
+A concrete implementation of the [`Processor`](#processor) class. It is instantiated by [`BrokenLinksCrawler`](#brokenlinkscrawler) and passed to the [`WorkerManager`](#workermanager) for use in concurrent task execution.
 
 The `process()` method is thread-safe and may be invoked by multiple threads simultaneously. Core responsibilities include:
 
@@ -86,7 +86,7 @@ This class encapsulates information about a hyperlink. Each instance includes:
 - The target **URL**
 - The **depth** in the crawl hierarchy
 - The **referring page** from which the link was discovered
-- The **status** of link (refer to LinkStatus below)
+- The **status** of link (refer to [`LinkStatus`](#linkstatus) below)
 - An optional **error text** 
 
 > A Python implementation Note: `__eq__()` and `__hash__()` should be defined to support comparison and efficient storage in hash-based collections, such as `set`.
@@ -95,7 +95,7 @@ This class encapsulates information about a hyperlink. Each instance includes:
 
 ### `LinkStatus`
 
-An `enum` representing the possible states of a `Link` object:
+An `enum` representing the possible states of a [`Link`](#link) object:
 
 - `NOT_VISITED`
 - `VISITED`
@@ -116,13 +116,13 @@ An **abstract base class** that defines the interface for generating output repo
 
 ### `JsonReport`
 
-A concrete implementation of `Report` that generates structured reports in JSON format.
+A concrete implementation of [`Report`](#report) that generates structured reports in JSON format.
 
 ---
 
 ### `HumanReport`
 
-A concrete implementation of `Report` that produces output in a human-readable format.
+A concrete implementation of [`Report`](#report) that produces output in a human-readable format.
 
 ---
 
@@ -134,5 +134,5 @@ This class is responsible for compiling and sending a report via email to predef
 
 ### `ReportFactory`
 
-A utility class for generating report instances based on user configuration. It returns objects implementing the `Report` interface.
+A utility class for generating report instances based on user configuration. It returns objects implementing the [`Report`](#report) interface.
 
