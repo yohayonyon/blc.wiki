@@ -1,4 +1,4 @@
-Welcome to the blc wiki!
+Welcome to the Broken Links Crawler (BLC) wiki!
 
 # 🔍 Overview
 
