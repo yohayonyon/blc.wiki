@@ -114,21 +114,15 @@ An **abstract base class** that defines the interface for generating output repo
 
 ---
 
-### `JsonReport`
+### `JsonReport`, `HumanReport` and `HtmlReport`
 
-A concrete implementation of [`Report`](#report) that generates structured reports in JSON format.
-
----
-
-### `HumanReport`
-
-A concrete implementation of [`Report`](#report) that produces output in a human-readable format.
+Concrete implementation of [`Report`](#report) that generates structured reports in JSON, human-readable text and HTML formats.
 
 ---
 
 ### `EmailReportSender`
 
-This class is responsible for compiling and sending a report via email to predefined recipients.
+This class is responsible for compiling and sending a report via email to predefined recipients. The method of delivery may vary depending on the report type.
 
 ---
 
@@ -136,3 +130,8 @@ This class is responsible for compiling and sending a report via email to predef
 
 A utility class for generating report instances based on user configuration. It returns objects implementing the [`Report`](#report) interface.
 
+---
+
+### `EmailMode` and `ReportType`
+
+These are Enum classes that define the available options for email sending behavior and report formats, respectively.
