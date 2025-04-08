@@ -60,13 +60,13 @@ This project demonstrates:
 - Compliance with web standards (`robots.txt`, SSL, email protocols)
 - Practical usage of third-party libraries (e.g., `requests`, `certifi`, `PyInstaller`)
 
-BLC serves as a platform to reinforce core software engineering principles while delivering a system with practical, real-world utility.
-
 ---
 
 ## 📁 Get Started
 
-Visit the [🚀 Command-Line Usage](./🚀-Command‐Line-Usage) page to learn how to configure, run, and customize BLC.
+Feel free to start with some [📄Sample Outputs](./📄Sample-Outputs).
+
+Visit the [🚀Usage Instructions](./🚀Usage-Instructions) page to learn how to configure, run, and customize BLC.
 
 Explore the sections - [📊 Initial Software Requirements](./Software-Requirements), [📐 High-Level Design](./High‐Level-Design) to explore the project's origin and architecture.
 
