@@ -74,8 +74,8 @@ The `process()` method is thread-safe and may be invoked by multiple threads sim
 
 - Fetching the content of a URL
 - Parsing HTML and PDF content to identify embedded links
-- Determining which links should be validated or added to the crawl queue and which are "broken".
-- The broken link are added in thread-safe manner to a list that may be used later to generate reports.
+- Determining which links should be validated or added to the crawl queue, and identifying those that are considered broken.
+- Broken links are recorded in a thread-safe list, which is later utilized for generating comprehensive reports.
 
 ---
 
