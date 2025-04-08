@@ -1,6 +1,6 @@
-# 🔍 Broken Links Crawler (BLC) – Overview
+# 🔍 Overview
 
-**BLC (Broken Links Crawler)** is a command-line tool developed in Python, designed to scan websites and identify broken or problematic hyperlinks. It is especially useful for web administrators, developers, and content managers who need to ensure the reliability and integrity of their online content.
+**BLC (Broken Links Crawler)** is a command-line tool developed in Python, designed to scan a website and identify broken or problematic hyperlinks. It is especially useful for web administrators, developers, and content managers who need to ensure the reliability and integrity of their online content.
 
 The tool is optimized for performance and scalability, supporting multi-threaded execution and customizable parameters to adapt to various scanning scenarios. Whether you're maintaining a personal site or managing large-scale institutional pages, BLC helps detect issues such as 404 errors, dead domains, HTTP/HTTPS mismatches, and misleading HTTP responses.
 
