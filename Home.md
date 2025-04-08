@@ -14,6 +14,6 @@ The tool is optimized for performance and scalability, supporting multi-threaded
 - Optional parsing of PDF documents for embedded links
 - Configurable crawl depth, thread count, and output format (e.g., JSON)
 - Email-based reporting with flexible trigger conditions
-- Designed for **Linux Ubuntu**, implemented in **Python**
+- Compatible with both **Linux Ubuntu** an **Windows**, implemented in **Python**
 
 BLC is fully open-source and easy to integrate into CI/CD workflows, automated audits, or one-off checks to ensure your links are always working as expected.
