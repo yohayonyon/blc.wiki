@@ -86,8 +86,10 @@ This class encapsulates information about a hyperlink. Each instance includes:
 - The target **URL**
 - The **depth** in the crawl hierarchy
 - The **referring page** from which the link was discovered
+- The **status** of link (refer to LinkStatus below)
+- An optional **error text** 
 
-> Implementation Note: `__eq__()` and `__hash__()` should be defined to support comparison and efficient storage in hash-based collections, such as `set`.
+> A Python implementation Note: `__eq__()` and `__hash__()` should be defined to support comparison and efficient storage in hash-based collections, such as `set`.
 
 ---
 
@@ -114,23 +116,23 @@ An **abstract base class** that defines the interface for generating output repo
 
 ### `JsonReport`
 
-A concrete implementation of `Report` that generates structured reports in **JSON** format.
+A concrete implementation of `Report` that generates structured reports in JSON format.
 
 ---
 
 ### `HumanReport`
 
-A concrete implementation of `Report` that produces output in a **human-readable** format, suitable for console or log file review.
+A concrete implementation of `Report` that produces output in a human-readable format.
 
 ---
 
 ### `EmailReportSender`
 
-This class is responsible for compiling and sending the generated report via email to predefined recipients.
+This class is responsible for compiling and sending a report via email to predefined recipients.
 
 ---
 
 ### `ReportFactory`
 
-A utility class for generating report instances based on user configuration or context. It returns objects implementing the `Report` interface, allowing for flexibility in how reports are handled.
+A utility class for generating report instances based on user configuration. It returns objects implementing the `Report` interface.
 
