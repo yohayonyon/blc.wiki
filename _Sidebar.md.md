@@ -1,6 +1,5 @@
 ## 📚 Project Navigation
 
-
 - [🚀 Command-Line Usage](./🚀-Command‐Line-Usage)  
   Learn how to configure, run, and customize BLC.
 
