@@ -2,8 +2,9 @@
 
 - [🏠 Home](Home)
 - [🚀 Command-Line Usage](🚀-Command‐Line-Usage)
-- [📐 High-Level Design](High-Level-Design)
 - [📊 Initial Software Requirements](Software-Requirements)
+- [📐 High-Level Design](High-Level-Design)
+- [🛠️ Implementation Notes](Implementation-Notes)
 - [🧪 Test Plan](Test-Plan)
 - [🧩 Class Descriptions](Class-Descriptions)
 - [📤 Email Report Configuration](Email-Report-Configuration)
