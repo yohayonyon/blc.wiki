@@ -19,15 +19,15 @@ To manage the interaction between threads safely and effectively:
 - All identified broken links are stored in a **thread-safe list** shared across threads.
 - Upon completion of the crawling process, the main thread utilizes this list to generate comprehensive reports.
 
-### 🧭 Architecture Diagram
+### 🧭 Thread Data Sharing Diagram
 
-- [System Architecture – Miro Board](https://miro.com/app/board/uXjVIHfIqSo=/)
+[![View Miro Board](https://github.com/yohayonyon/blc/blob/main/images/threads_data_sharing_diagram.jpg)](https://miro.com/app/board/uXjVIHfIqSo=/)
 
 ---
 
 ## 📐 Class Diagram
 
-- [Class Diagram – Miro Board](https://miro.com/app/board/uXjVIJXjSXk=/)
+[![View Miro Board](https://github.com/yohayonyon/blc/blob/main/images/class_diagram.jpg)](https://miro.com/app/board/uXjVIJXjSXk=/)
 
 ---
 
