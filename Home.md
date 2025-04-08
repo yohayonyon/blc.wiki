@@ -51,7 +51,7 @@ BLC is optimized for performance, flexibility, and ease of use. It supports mult
 
 ## 📁 Get Started
 
-> Head over to the [Usage Guide](./Command-Line-Usage) for setup instructions, examples, and CLI options.
+> Head over to the [Usage Guide](./🚀-Command‐Line-Usage) for setup instructions, examples, and CLI options.
 
 Looking to contribute? Have feedback? Want to report an issue? Visit the [GitHub repository](https://github.com/yohayonyon/blc).
 
