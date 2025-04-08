@@ -68,7 +68,7 @@ BLC serves as a platform to reinforce core software engineering principles while
 
 Visit the [🚀 Command-Line Usage](./🚀-Command‐Line-Usage) page to learn how to configure, run, and customize BLC.
 
-Explore the sections - [📊 Initial Software Requirements](./Software-Requirements), [📐 High-Level Design](./High‐Level‐Design) to explore the project's origin and architecture.
+Explore the sections - [📊 Initial Software Requirements](./Software-Requirements), [📐 High-Level Design](./High‐Level-Design) to explore the project's origin and architecture.
 
 Check out [🛠️ Implementation Notes](./🛠%EF%B8%8F-Implementation-Notes) for how it was built, including key tools and technologies used.
 
