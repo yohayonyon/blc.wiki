@@ -1,9 +1,18 @@
-# 📚 BLC Wiki
+## 📚 Project Navigation
 
-- [🏠 Home](Home)
-- [🚀 Command-Line Usage](🚀-Command‐Line-Usage)
-- [📊 Initial Software Requirements](Software-Requirements)
-- [📐 High-Level Design](High‐Level-Design)
-- [🛠️ Implementation Notes](%F0%9F%9B%A0%EF%B8%8F-Implementation-Notes)
-- [📤 Email Report Configuration](Email-Report-Configuration)
-- [🧰 Tools & Environment](Implementation-Notes)
+- [🚀 Command-Line Usage](./🚀-Command‐Line-Usage)  
+  Learn how to configure, run, and customize BLC.
+
+- [📊 Initial Software Requirements](./Software-Requirements)  
+- [📐 High-Level Design](./High‐Level-Design)  
+  Explore the project's origin and architecture.
+
+- [🛠️ Implementation Notes](./🛠%EF%B8%8F-Implementation-Notes)  
+  Tools, technologies, and key implementation decisions.
+
+- [🐞 Progress and Improvements](./🐞-Crawler-URL-Fetching-Issues-–-Progress-and-Improvements)  
+- [🛠️ The Challenges](./🛠️-Crawler-URL-Fetching-Issues-‐-The-Challenges)  
+  See what was done and achieved.
+
+- [🚀 Performance Tuning: Thread Count](./🚀-Performance-Tuning:-Thread-Count)  
+  Discussion on thread number optimization.
