@@ -6,7 +6,8 @@ The following technologies and tools were utilized throughout the development of
 - **Programming Language:** Python **3.12.3**
 - **IDE:** Development was primarily conducted in **PyCharm Community Edition**. Later, **PyCharm Professional** was used to enable seamless integration with WSL.
 - **Version Control:** **GitHub** was used for version control. You are on the right place!
-- **Package Management:** All project dependencies are listed in the `requirements.txt` file, located in the main code directory, following standard Python practices.
+- **Dependencies Management:** All project dependencies are listed in the `requirements.txt` file, located in the main code directory, following standard Python practices.
+- **Packaging:** The entire project was bundled into a single executable file using PyInstaller.
 
 ---
 
