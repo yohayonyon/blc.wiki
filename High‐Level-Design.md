@@ -32,6 +32,7 @@ To manage the interaction between threads safely and effectively:
 ---
 
 ## 🧩 Class Responsibilities
+Note: The Enum classes (LinkStatus, EmailMode, and ReportType) are omitted from the diagram for clarity and simplicity.
 
 ### `BrokenLinksCrawler`
 
