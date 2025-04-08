@@ -1,7 +1,7 @@
 # 📚 BLC Wiki
 
 - [🏠 Home](Home)
-- [🚀 Command-Line Usage](Command-Line-Usage)
+- [🚀 Command-Line Usage](🚀-Command‐Line-Usage)
 - [📐 High-Level Design](High-Level-Design)
 - [📊 Software Requirements](Software-Requirements)
 - [🧪 Test Plan](Test-Plan)
