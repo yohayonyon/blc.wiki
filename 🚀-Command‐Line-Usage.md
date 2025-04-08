@@ -14,7 +14,7 @@ python blc.py [options] url
 
 2. **As a standalone executable** (if compiled into a single file):
 
-- On Linux/macOS:
+- On Linux:
 
 ```bash
 ./blc [options] url
