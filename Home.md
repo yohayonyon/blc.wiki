@@ -53,7 +53,7 @@ BLC is optimized for performance, flexibility, and ease of use. It supports mult
 
 > Head over to the [Usage Guide](./Command-Line-Usage) for setup instructions, examples, and CLI options.
 
-Looking to contribute? Have feedback? Want to report an issue? Visit the [GitHub repository](https://github.com/your-org/blc).
+Looking to contribute? Have feedback? Want to report an issue? Visit the [GitHub repository](https://github.com/yhayonyon/blc).
 
 ---
 
