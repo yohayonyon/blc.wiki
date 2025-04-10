@@ -13,7 +13,7 @@
   Tools, technologies, and key implementation decisions.
 
 
-- [🐞 Progress and Improvements](./🐞-Crawler-URL-Fetching-Issues-–-Progress-and-Improvements)  
+- [🔧 Crawler Fetch Failures & Workarounds](./🔧-Crawler-Fetch-Failures-&-Workarounds)  
 - [🚫 Sites That Restrict Automated Crawling](./%F0%9F%9A%AB-Sites-That-Restrict-Automated-Crawling)
   See what was done and achieved.
 
