@@ -1,6 +1,4 @@
 
-### 🚫 Sites That Restrict Automated Crawling
-
 Certain websites actively restrict access by automated agents such as crawlers or bots. These restrictions may manifest as:
 
 - HTTP `403 Forbidden` responses  
