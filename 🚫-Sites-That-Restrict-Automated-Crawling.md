@@ -33,8 +33,6 @@ To simulate browser-like behavior, BLC experimented with custom `User-Agent` hea
 headers = {"User-Agent": "Mozilla/5.0 (compatible; BLC/1.0)"}
 ```
 
-Despite this adjustment, most target servers continued to restrict access. The modification had minimal impact and was therefore excluded from the final implementation.
-
 ---
 
 ### ⏱️ Rate Limiting and Throttling Strategies
