@@ -16,15 +16,14 @@ The system is designed to operate with multiple threads to improve performance a
 
 To manage the interaction between threads safely and effectively:
 
-- A **thread-safe queue** is employed to coordinate the crawling workload.
+- A **thread-safe queue and set** are employed to coordinate the crawling workload.
 - Each crawling thread retrieves URLs from the queue and visits the corresponding pages.
-- Discovered URLs from HTML pages or PDF documents are added back to the queue for future crawling.
+- The discovered URLs are re-queued for crawling unless they already exist in the set.
 - All identified broken links are stored in a **thread-safe list** shared across threads.
 - The live display thread uses both the queue and the list to update the display during crawling.
 - Upon crawling completion of the crawling process, the main thread utilizes this list to generate comprehensive reports.
 
-
-![threads_data_sharing_diagram](https://github.com/user-attachments/assets/54b53905-ac1a-49c7-9d67-e946876e5277)
+![threads_data_sharing_diagram](https://github.com/user-attachments/assets/75b80d19-5fd3-4766-9216-265484c84410)
 
 ---
 
