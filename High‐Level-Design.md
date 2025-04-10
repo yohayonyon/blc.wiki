@@ -12,7 +12,7 @@ The system is designed to operate with multiple threads to improve performance a
 
 ![threads timeline](https://github.com/user-attachments/assets/fcf710a4-7b4c-43ea-afe5-840d13235e4b)
 
-### Thread Synchronization
+### Thread Synchronization and data sharing
 
 To manage the interaction between threads safely and effectively:
 
