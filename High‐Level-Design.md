@@ -10,7 +10,7 @@ The system is designed to operate with multiple threads to improve performance a
 - Multiple **crawling threads** work concurrently to handle link fetching. While one thread waits for an HTTP response, others continue dispatching new requests, thus maximizing efficiency.
 - A **live display thread** shows the execution time and progress.
 
-![threads timeline](https://github.com/user-attachments/assets/fcf710a4-7b4c-43ea-afe5-840d13235e4b)
+![threads timeline](https://github.com/user-attachments/assets/9418af37-5b37-4f49-8556-614d9f785e62)
 
 ### Thread Synchronization and data sharing
 
