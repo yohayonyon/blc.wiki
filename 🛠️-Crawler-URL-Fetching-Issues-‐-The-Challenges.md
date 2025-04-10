@@ -1,38 +1,65 @@
-### 🚫 Sites That Block Crawlers
 
-Some websites deliberately block bots and automated crawlers. These blocks may result in errors like:
+### 🚫 Sites That Restrict Automated Crawling
 
-- HTTP `403 Forbidden`
-- HTTP `503 Service Unavailable`
-- Unexpected redirects
-- CAPTCHA challenges
-- Hanging or dropped connections
+Certain websites actively restrict access by automated agents such as crawlers or bots. These restrictions may manifest as:
 
-First and foremost, BLC is primarily intended for use by site owners, who are unlikely to block their own crawler. However, efforts were still made to improve compatibility with a wide range of websites. This section outlines strategies for crawling websites even when the crawler is not explicitly allowed or welcomed.
- 
----
+- HTTP `403 Forbidden` responses  
+- HTTP `503 Service Unavailable` errors  
+- Unexpected redirections  
+- CAPTCHA challenges  
+- Connection timeouts or dropped requests
 
-### 🤖 robots.txt Handling
-The robots.txt file is a standard placed at the root of a website that instructs web crawlers which pages or directories may or may not be accessed.
-BLC initially included logic to read, parse, and respect these rules; however, this had no impact on the fetch error rate.
-Additionally, since BLC must still validate links to disallowed pages, the robots.txt handling was removed.
+Although the Broken Link Checker (BLC) is primarily intended for use by website owners—who are unlikely to block their own crawler—robustness across diverse web environments was a design objective.  
+This section documents the techniques explored to improve compatibility with websites that impose crawler restrictions.
 
 ---
 
-### 🕵️ Set a realistic `User-Agent`
-Customizing the request headers to mimic those of a standard browser was expected to improve access. However, these adjustments had little to no effect, and the code was eventually removed.
+### 🤖 `robots.txt` Compliance
 
-  ```python
-  headers = {"User-Agent": "Mozilla/5.0 (compatible; BLC/1.0)"}
-  ```
+The `robots.txt` file is a standard mechanism through which websites communicate their crawling policies to automated agents.
+
+Initially, BLC implemented logic to parse and adhere to `robots.txt` directives. However, this approach proved counterproductive for the following reasons:
+
+- It did not reduce the frequency of fetch errors  
+- BLC must validate **all links**, including those pointing to disallowed paths or **external domains**, to ensure comprehensive link coverage
+
+**Conclusion:** Support for `robots.txt` was removed to avoid false negatives during validation.
 
 ---
 
-### Too many requests in a short time (rate-limiting or throttling)
-An attempt was made to adjust request retries and introduce varying delays between them. While this led to a modest improvement, BLC’s core goal is to scan a specific domain using many threads in parallel. As a result, some websites still block it—often rejecting all requests after a few minutes of activity.
+### 🕵️ HTTP Header Manipulation: `User-Agent`
+
+To simulate browser-like behavior, BLC experimented with custom `User-Agent` headers:
+
+```python
+headers = {"User-Agent": "Mozilla/5.0 (compatible; BLC/1.0)"}
+```
+
+Despite this adjustment, most target servers continued to restrict access. The modification had minimal impact and was therefore excluded from the final implementation.
 
 ---
 
-### A word about anti-bot services like Cloudflare, Akamai, or BotFight Mode
-Anti-bot services such as Cloudflare, Akamai, and BotFight Mode are security solutions that help websites identify, block, or restrict access from bots—particularly those that are unauthorized, abusive, or potentially harmful.
-While legitimate crawlers can often improve their success rate by complying with these services' guidelines, doing so was beyond the scope of this project.
+### ⏱️ Rate Limiting and Throttling Strategies
+
+To reduce the likelihood of triggering anti-bot mechanisms, BLC incorporated:
+
+- Controlled request retries  
+- Randomized delays between requests
+
+These measures yielded **moderate improvements**. Nevertheless, due to BLC’s multithreaded architecture, some websites continued to block access after a short duration of high-frequency requests.
+
+---
+
+### 🧱 Anti-Bot Services (e.g., Cloudflare, Akamai)
+
+Web infrastructure services such as **Cloudflare**, **Akamai**, and **BotFight Mode** employ sophisticated techniques to detect and block automated access.
+
+While some bots may gain limited access by adhering to these services' guidelines, designing for full compliance was beyond the scope of this project. The focus remained on functional link validation rather than evasion or bypass strategies.
+
+---
+
+### 🔗 Validation of External Links
+
+BLC is designed to verify **all discovered URLs**, including those linking to **external websites**. Even when these target sites restrict crawling, such links must be checked to identify broken or redirected endpoints.
+
+Therefore, crawler compatibility strategies were assessed not only for first-party domains but also in the context of outbound link validation—an essential aspect of comprehensive link integrity.
