@@ -14,7 +14,7 @@
 
 
 - [🐞 Progress and Improvements](./🐞-Crawler-URL-Fetching-Issues-–-Progress-and-Improvements)  
-- [🛠️ The Challenges](./🛠️-Crawler-URL-Fetching-Issues-‐-The-Challenges)  
+- [🚫 Sites That Restrict Automated Crawling](./🛠️-Crawler-URL-Fetching-Issues-‐-The-Challenges)  
   See what was done and achieved.
 
 
