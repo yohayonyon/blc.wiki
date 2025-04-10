@@ -13,24 +13,14 @@ Use **IDNA (Internationalized Domain Names in Applications)** encoding to proper
 
 ### 🔐 SSL Verification Errors
 
-#### ❌ Case 1: SSL: CERTIFICATE_VERIFY_FAILED – Missing Root or Intermediate Certificates
-
-Some websites failed certificate validation because Python's default certificate store may be outdated or missing necessary certificates (e.g., intermediate certs).
+#### ❌ Client-Side Issues
+Some clients have outdated or incomplete certificate stores
 
 ✅ Solution:
 Use the [`certifi`](https://pypi.org/project/certifi/) package, which includes a trusted, up-to-date CA bundle maintained by Mozilla.
 
----
-
-#### 🌀 Case 2: SSL: CERTIFICATE_VERIFY_FAILED – Incomplete Certificate Chain
-
-A complete certificate chain includes:
-
-1. Server certificate  
-2. Intermediate certificate(s)  
-3. Root CA (trusted by the client)
-
-If any part of this chain—especially the intermediate cert—is missing, the SSL handshake fails.
+#### 🌀 Server-Side Issues
+Misconfigured servers (e.g., expired certs, missing intermediates)
 
 ✅ Solution:
 The crawler first attempts a request with full certificate validation.  
@@ -41,4 +31,3 @@ If that fails, it retries the request with SSL verification disabled.
 
 #### 🛠️ More work to do
 These strategies significantly improved the crawler's reliability when accessing a wide variety of web environments.
-Yet, there are issues that more complicated to solve.
