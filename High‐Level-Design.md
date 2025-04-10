@@ -20,7 +20,7 @@ To manage the interaction between threads safely and effectively:
 - Each crawling thread retrieves URLs from the queue and visits the corresponding pages.
 - Discovered URLs from HTML pages or PDF documents are added back to the queue for future crawling.
 - All identified broken links are stored in a **thread-safe list** shared across threads.
-- The live display thread uses both the queue and list to update the display during crawling.
+- The live display thread uses both the queue and the list to update the display during crawling.
 - Upon crawling completion of the crawling process, the main thread utilizes this list to generate comprehensive reports.
 
 
