@@ -8,6 +8,9 @@ The system is designed to operate with multiple threads to improve performance a
 
 - A **main thread** is responsible for initializing the application and generating the final reports.
 - Multiple **crawling threads** work concurrently to handle link fetching. While one thread waits for an HTTP response, others continue dispatching new requests, thus maximizing efficiency.
+- A **live display thread** shows the execution time and progress.
+
+![threads timeline](https://github.com/user-attachments/assets/fcf710a4-7b4c-43ea-afe5-840d13235e4b)
 
 ### Thread Synchronization
 
