@@ -1,3 +1,4 @@
+
 **BLC (Broken Links Crawler)** is a Python command-line tool for crawling websites, identifying broken links, and optionally sending a report via email.
 
 ---
@@ -26,7 +27,7 @@ python blc.py [options] url
 blc.exe [options] url
 ```
 
-On [v1.0.5](https://github.com/yohayonyon/blc/releases/tag/v1.0.5) a compiled executable can be found in [the dist directory](https://github.com/yohayonyon/blc/tree/main/dist).
+On [v1.0.6](https://github.com/yohayonyon/blc/releases/tag/v1.0.6) a compiled executable can be found in [the dist directory](https://github.com/yohayonyon/blc/tree/main/dist).
 
 > 📝 These standalone versions can be generated using tools like [PyInstaller](https://pyinstaller.org/) or [Nuitka](https://nuitka.net/).
 
@@ -35,19 +36,19 @@ On [v1.0.5](https://github.com/yohayonyon/blc/releases/tag/v1.0.5) a compiled ex
 ## 📦 Usage
 
 ```bash
-blc [-h] [-t THREADS] [-d DEPTH] [-s]
-    [-v {none,trace,debug,info,success,warning,error,critical}]
-    [--log_file LOG_FILE]
-    [--human_report_name HUMAN_REPORT_NAME]
-    [--json_report_name JSON_REPORT_NAME]
-    [--html_report_name HTML_REPORT_NAME]
-    [--log_display]
-    [--email_to EMAIL_TO]
-    [--email_mode {always,on_error,never}]
-    [--email_type {human,json,html}]
-    [--test_mode]
-    [--email_config EMAIL_CONFIG]
-    url
+usage: blc [-h] [-t THREADS] [-d DEPTH] [-s]
+           [-v {none,trace,debug,info,success,warning,error,critical}]
+           [--log_file LOG_FILE]
+           [--log_display]
+           [--text_report TEXT_REPORT]
+           [--json_report JSON_REPORT]
+           [--html_report HTML_REPORT]
+           [--email_to EMAIL_TO]
+           [--email_mode {always,on_error,never}]
+           [--email_type {human,json,html}]
+           [--email_config EMAIL_CONFIG]
+           [--test_mode]
+           url
 ```
 
 ---
@@ -70,15 +71,15 @@ blc [-h] [-t THREADS] [-d DEPTH] [-s]
 | `-s`, `--silent` | Suppress live terminal output. |
 | `-v LEVEL`, `--log_verbosity LEVEL` | Logging verbosity level.<br>Options: `none`, `trace`, `debug`, `info`, `success`, `warning`, `error`, `critical` |
 | `--log_file LOG_FILE` | Custom log file name (default: `blc.log`). |
-| `--human_report_name HUMAN_REPORT_NAME` | Custom name for the human-readable report (default: `report.txt`). |
-| `--json_report_name JSON_REPORT_NAME` | Custom name for the JSON report file (default: `report.json`). |
-| `--html_report_name HTML_REPORT_NAME` | Custom name for the HTML report file (default: `report.html`). |
 | `--log_display` | If set, log messages will also be printed to `stdout`. |
+| `--text_report TEXT_REPORT` | Custom name for the plain-text report file (default: `report.txt`). |
+| `--json_report JSON_REPORT` | Custom name for the JSON report file (default: `report.json`). |
+| `--html_report HTML_REPORT` | Custom name for the HTML report file (default: `report.html`). |
 | `--email_to EMAIL_TO` | Destination email address for sending the report. |
 | `--email_mode MODE` | When to send the report via email.<br>Options: `always`, `on_error`, `never` |
 | `--email_type TYPE` | Format of the email report.<br>Options: `human`, `json`, `html` |
-| `--test_mode` | Run the crawler in test mode to print a single csv line to the log. |
 | `--email_config EMAIL_CONFIG` | Path to JSON config file with SMTP credentials. |
+| `--test_mode` | Run the crawler in test mode to print a single csv line to the log. |
 
 ---
 
