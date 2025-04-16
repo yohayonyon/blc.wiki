@@ -26,7 +26,7 @@ python blc.py [options] url
 blc.exe [options] url
 ```
 
-On [v1.0.1](https://github.com/yohayonyon/blc/releases/tag/v1.0.1) a compiled executable can be found in [the dist directory](https://github.com/yohayonyon/blc/tree/main/dist).
+On [v1.0.5](https://github.com/yohayonyon/blc/releases/tag/v1.0.5) a compiled executable can be found in [the dist directory](https://github.com/yohayonyon/blc/tree/main/dist).
 
 > 📝 These standalone versions can be generated using tools like [PyInstaller](https://pyinstaller.org/) or [Nuitka](https://nuitka.net/).
 
@@ -35,17 +35,19 @@ On [v1.0.1](https://github.com/yohayonyon/blc/releases/tag/v1.0.1) a compiled ex
 ## 📦 Usage
 
 ```bash
-blc.py [-h] [-t THREADS] [-d DEPTH] [-s]
-       [-v {none,trace,debug,info,success,warning,error,critical}]
-       [--log_file LOG_FILE]
-       [--human_report_name HUMAN_REPORT_NAME]
-       [--json_report_name JSON_REPORT_NAME]
-       [--html_report_name HTML_REPORT_NAME]
-       [--log_display]
-       [--email_to EMAIL_TO]
-       [--email_mode {always,on_error,never}]
-       [--email_type {human,json,html}]
-       url
+blc [-h] [-t THREADS] [-d DEPTH] [-s]
+    [-v {none,trace,debug,info,success,warning,error,critical}]
+    [--log_file LOG_FILE]
+    [--human_report_name HUMAN_REPORT_NAME]
+    [--json_report_name JSON_REPORT_NAME]
+    [--html_report_name HTML_REPORT_NAME]
+    [--log_display]
+    [--email_to EMAIL_TO]
+    [--email_mode {always,on_error,never}]
+    [--email_type {human,json,html}]
+    [--test_mode]
+    [--email_config EMAIL_CONFIG]
+    url
 ```
 
 ---
@@ -75,6 +77,8 @@ blc.py [-h] [-t THREADS] [-d DEPTH] [-s]
 | `--email_to EMAIL_TO` | Destination email address for sending the report. |
 | `--email_mode MODE` | When to send the report via email.<br>Options: `always`, `on_error`, `never` |
 | `--email_type TYPE` | Format of the email report.<br>Options: `human`, `json`, `html` |
+| `--test_mode` | Run the crawler in test mode to print a single csv line to the log. |
+| `--email_config EMAIL_CONFIG` | Path to JSON config file with SMTP credentials. |
 
 ---
 
@@ -83,6 +87,7 @@ blc.py [-h] [-t THREADS] [-d DEPTH] [-s]
 ```bash
 python blc.py -t 5 -d 3 --log_file crawler.log \
     --email_to admin@example.com --email_mode on_error --email_type html \
+    --email_config email_config.json \
     https://example.com
 ```
 
@@ -90,15 +95,25 @@ This command:
 - Crawls `https://example.com`
 - Uses 5 threads and depth 3
 - Logs to `crawler.log`
+- Loads email settings from `email_config.json`
 - Sends an HTML email report to `admin@example.com` **only if errors are found**
 
 ---
 
 ## 📝 Notes
 
-- Reports can be saved in **human-readable**, **JSON**, or **HTML** formats.
-- Email sending requires proper SMTP credentials set via environment variables.
-- You can customize verbosity to see live crawl progress or suppress it entirely.
-- The tool can be packaged into an executable for portability and ease of use.
+- Reports are saved in **human-readable**, **JSON** and **HTML** formats.
+- Email sending **requires a JSON file** with SMTP credentials, e.g.:
+
+```json
+{
+  "smtp_address": "smtp.gmail.com",
+  "smtp_port": "587",
+  "sender_email": "your_email@gmail.com",
+  "sender_password": "your_app_password"
+}
+```
+
+- You can specify the config file using `--email_config`. If omitted, it defaults to `email_config.json`.
 
 ---
