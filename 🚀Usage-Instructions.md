@@ -27,7 +27,7 @@ python blc.py [options] url
 blc.exe [options] url
 ```
 
-On [v1.0.6](https://github.com/yohayonyon/blc/releases/tag/v1.0.6) a compiled executable can be found in [the dist directory](https://github.com/yohayonyon/blc/tree/main/dist).
+On [v1.0.7](https://github.com/yohayonyon/blc/releases/tag/v1.0.7) a compiled executable can be found in [the dist directory](https://github.com/yohayonyon/blc/tree/main/dist).
 
 > 📝 These standalone versions can be generated using tools like [PyInstaller](https://pyinstaller.org/) or [Nuitka](https://nuitka.net/).
 
