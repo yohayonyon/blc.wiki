@@ -74,7 +74,7 @@ Check out [🛠️ Implementation Notes](./🛠%EF%B8%8F-Implementation-Notes) f
 
 Crawling the web isn’t as straightforward as it might seem. You can check out what challenges came up and how they were handled in - [🔧 Crawler Fetch Failures & Workarounds](./🔧-Crawler-Fetch-Failures-&-Workarounds), and see how BLC deals with blocked access in [🚫 Sites That Restrict Automated Crawling](./%F0%9F%9A%AB-Sites-That-Restrict-Automated-Crawling).
 
-A discussion on thread number optimization can be found on [🚀 Performance Tuning: Thread Count](./🚀-Performance-Tuning:-Thread-Count).
+A discussion on thread number optimization can be found on [🚀 Thread Count Optimization](./🚀-Thread-Count-Optimization).
 
 ---
 
