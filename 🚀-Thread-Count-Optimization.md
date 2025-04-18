@@ -23,10 +23,11 @@ Increasing thread count generally improved crawl speed—up to a point. Each sit
 ## 📌 Illustrative Examples
 
 - **[IKEA Israel](https://www.ikea.com/il/he/)**: A crawler-friendly site. Performance improved steadily, peaking at **25.57 pages/sec** with around **20 threads**. Beyond that, throughput slightly declined.
+![image](https://github.com/user-attachments/assets/b8d82cdd-4b17-4b6f-b361-72c26123b80b)
 
 - **[Wikipedia](https://en.wikipedia.org/wiki/Main_Page)**: Also crawler-friendly. Performance peaked at **11 pages/sec** with around **14 threads**, with no major gains from additional threads.
+![image](https://github.com/user-attachments/assets/e5b68670-a4e7-439d-b22e-e35663aba06d)
 
-- **[Israel Hayom](https://www.israelhayom.co.il/)**: Performance peaked at **15 pages/sec** with **12 threads**. Higher thread counts (e.g., 70+) resulted in increased crawl time and reduced efficiency—likely due to server-side throttling.
 
 ---
 
