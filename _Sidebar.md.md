@@ -1,5 +1,8 @@
 ## 📚 Project Navigation
 
+- [Home](./)  
+
+
 - [🚀Usage Instructions](./🚀Usage-Instructions)  
   Learn how to configure, run, and customize BLC.
 
